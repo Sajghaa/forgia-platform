@@ -49,7 +49,7 @@ export default function DashboardPage() {
           {UPCOMING_SESSIONS.map((s, i) => (
             <Card
               key={i}
-              className="flex flex-wrap items-center justify-between gap-4 border-forge-steel bg-forge-charcoal p-4"
+              className="flex flex-row flex-wrap items-center justify-between gap-4 border-forge-steel bg-forge-charcoal p-4"
             >
               <div>
                 <p className="text-xs text-forge-orange">{s.courseName}</p>
