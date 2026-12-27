@@ -71,7 +71,7 @@ export default function SettingsPage() {
 
           <Button
             type="submit"
-            className="bg-forge-orange text-forge-black hover:bg-forge-amber"
+            className="bg-forge-orange text-forge-on-accent hover:bg-forge-amber"
           >
             Save changes
           </Button>

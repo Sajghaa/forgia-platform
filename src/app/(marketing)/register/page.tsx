@@ -158,7 +158,7 @@ export default function RegisterPage() {
 
           <Button
             type="submit"
-            className="bg-forge-orange text-forge-black hover:bg-forge-amber"
+            className="bg-forge-orange text-forge-on-accent hover:bg-forge-amber"
           >
             Submit registration
           </Button>

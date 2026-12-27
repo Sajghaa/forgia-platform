@@ -6,7 +6,7 @@ import { ProgramCard } from "@/components/marketing/program-card";
 import { CourseCard } from "@/components/marketing/course-card";
 
 const primaryLink =
-  "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-black transition-colors hover:bg-forge-amber";
+  "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber";
 const secondaryLink =
   "inline-flex h-11 items-center rounded-lg border border-forge-steel px-5 text-sm font-semibold text-forge-cream transition-colors hover:border-forge-orange/60";
 

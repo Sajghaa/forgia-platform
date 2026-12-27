@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BRAND } from "@/lib/brand";
 import { STUDENT } from "@/lib/mock-platform";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 function titleFor(pathname: string): string {
   if (pathname.startsWith("/my-courses")) return "My Courses";
@@ -36,6 +37,7 @@ export function PlatformTopbar() {
         <span className="hidden text-sm text-forge-mist md:block">
           {STUDENT.cohort}
         </span>
+        <ThemeToggle />
         <div className="flex size-9 items-center justify-center rounded-full border border-forge-steel bg-forge-charcoal text-xs font-semibold text-forge-cream">
           {initials}
         </div>

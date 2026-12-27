@@ -5,7 +5,7 @@ import { Card } from "@/components/ui/card";
 import { PROGRAMS, UNIVERSITY_TIERS } from "@/lib/constants";
 
 const primaryLink =
-  "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-black transition-colors hover:bg-forge-amber";
+  "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber";
 const secondaryLink =
   "inline-flex h-11 items-center rounded-lg border border-forge-steel px-5 text-sm font-semibold text-forge-cream transition-colors hover:border-forge-orange/60";
 
@@ -100,7 +100,7 @@ export default function ProgramsPage() {
               <div className="flex items-start justify-between gap-4">
                 <h3 className="forge-display text-xl">{tier.name}</h3>
                 {tier.recommended && (
-                  <Badge className="bg-forge-orange text-forge-black">
+                  <Badge className="bg-forge-orange text-forge-on-accent">
                     RECOMMENDED
                   </Badge>
                 )}

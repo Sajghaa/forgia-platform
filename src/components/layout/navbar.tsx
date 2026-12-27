@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BRAND } from "@/lib/brand";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const links = [
   { href: "/programs", label: "Programs" },
@@ -10,7 +11,7 @@ const links = [
 export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-forge-steel/70 bg-forge-black/80 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6">
         <Link href="/" className="flex items-center gap-2">
           <span className="inline-block size-2 rounded-full bg-forge-orange shadow-[0_0_12px_var(--color-forge-orange)]" />
           <span className="forge-display text-xl tracking-tight">
@@ -31,6 +32,7 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <Link
             href="/dashboard"
             className="hidden h-9 items-center rounded-lg px-3 text-sm text-forge-mist transition-colors hover:text-forge-cream sm:inline-flex"
@@ -39,7 +41,7 @@ export function Navbar() {
           </Link>
           <Link
             href="/register"
-            className="inline-flex h-9 items-center rounded-lg bg-forge-orange px-4 text-sm font-semibold text-forge-black transition-colors hover:bg-forge-amber"
+            className="inline-flex h-9 items-center rounded-lg bg-forge-orange px-4 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber"
           >
             Register
           </Link>

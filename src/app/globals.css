@@ -47,54 +47,74 @@
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
 
-  /* Forgia forge palette */
-  --color-forge-black:    #0a0a0b;
-  --color-forge-charcoal: #17171a;
-  --color-forge-steel:    #2a2a2f;
-  --color-forge-mist:     #8a8a92;
-  --color-forge-cream:    #f5f1e8;
-  --color-forge-orange:   #ff6a1a;
-  --color-forge-amber:    #ffb020;
-  --color-forge-ember:    #c2410c;
+  /* Forgia tokens → runtime CSS vars that flip with theme */
+  --color-forge-black:     var(--forge-bg);
+  --color-forge-charcoal:  var(--forge-card);
+  --color-forge-steel:     var(--forge-border);
+  --color-forge-mist:      var(--forge-muted);
+  --color-forge-cream:     var(--forge-text);
+  --color-forge-orange:    var(--forge-accent);
+  --color-forge-amber:     var(--forge-accent-hover);
+  --color-forge-on-accent: var(--forge-on-accent);
+  --color-forge-ember:     #c2410c;
 }
 
-/* Dark forge theme as the default */
+/* ── Light mode (default :root) ─────────────────────────────── */
 :root {
-  --background: #0a0a0b;
-  --foreground: #f5f1e8;
-  --card: #17171a;
-  --card-foreground: #f5f1e8;
-  --popover: #17171a;
-  --popover-foreground: #f5f1e8;
-  --primary: #ff6a1a;
-  --primary-foreground: #0a0a0b;
-  --secondary: #2a2a2f;
-  --secondary-foreground: #f5f1e8;
-  --muted: #2a2a2f;
-  --muted-foreground: #8a8a92;
-  --accent: #2a2a2f;
-  --accent-foreground: #f5f1e8;
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: #2a2a2f;
-  --input: #2a2a2f;
-  --ring: #ff6a1a;
-  --chart-1: #ff6a1a;
-  --chart-2: #ffb020;
-  --chart-3: #c2410c;
-  --chart-4: #8a8a92;
-  --chart-5: #f5f1e8;
+  --forge-bg:           #faf8f5;
+  --forge-card:         #ffffff;
+  --forge-border:       #e5e1d8;
+  --forge-text:         #1a1a1c;
+  --forge-muted:        #6b6b73;
+  --forge-accent:       #c2410c;
+  --forge-accent-hover: #a83a0a;
+  --forge-on-accent:    #ffffff;
+
+  --background: #faf8f5;
+  --foreground: #1a1a1c;
+  --card: #ffffff;
+  --card-foreground: #1a1a1c;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1c;
+  --primary: #c2410c;
+  --primary-foreground: #ffffff;
+  --secondary: #f0ede5;
+  --secondary-foreground: #1a1a1c;
+  --muted: #f0ede5;
+  --muted-foreground: #6b6b73;
+  --accent: #f0ede5;
+  --accent-foreground: #1a1a1c;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #e5e1d8;
+  --input: #e5e1d8;
+  --ring: #c2410c;
+  --chart-1: #c2410c;
+  --chart-2: #e88a3a;
+  --chart-3: #a83a0a;
+  --chart-4: #6b6b73;
+  --chart-5: #1a1a1c;
   --radius: 0.625rem;
-  --sidebar: #17171a;
-  --sidebar-foreground: #f5f1e8;
-  --sidebar-primary: #ff6a1a;
-  --sidebar-primary-foreground: #0a0a0b;
-  --sidebar-accent: #2a2a2f;
-  --sidebar-accent-foreground: #f5f1e8;
-  --sidebar-border: #2a2a2f;
-  --sidebar-ring: #ff6a1a;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1a1c;
+  --sidebar-primary: #c2410c;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f0ede5;
+  --sidebar-accent-foreground: #1a1a1c;
+  --sidebar-border: #e5e1d8;
+  --sidebar-ring: #c2410c;
 }
 
+/* ── Dark mode ──────────────────────────────────────────────── */
 .dark {
+  --forge-bg:           #0a0a0b;
+  --forge-card:         #17171a;
+  --forge-border:       #2a2a2f;
+  --forge-text:         #f5f1e8;
+  --forge-muted:        #8a8a92;
+  --forge-accent:       #ff6a1a;
+  --forge-accent-hover: #ffb020;
+  --forge-on-accent:    #0a0a0b;
+
   --background: #0a0a0b;
   --foreground: #f5f1e8;
   --card: #17171a;

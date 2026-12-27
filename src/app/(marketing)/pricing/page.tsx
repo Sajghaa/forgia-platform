@@ -9,7 +9,7 @@ import {
 } from "@/lib/constants";
 
 const primaryLink =
-  "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-black transition-colors hover:bg-forge-amber";
+  "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber";
 
 export default function PricingPage() {
   const planOrder: ("hs" | "uni8" | "uni12")[] = ["hs", "uni8", "uni12"];
@@ -43,7 +43,7 @@ export default function PricingPage() {
               <div className="flex items-start justify-between gap-4">
                 <h3 className="forge-display text-xl">{tier.name}</h3>
                 {tier.recommended && (
-                  <Badge className="bg-forge-orange text-forge-black">
+                  <Badge className="bg-forge-orange text-forge-on-accent">
                     RECOMMENDED
                   </Badge>
                 )}
