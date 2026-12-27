@@ -29,12 +29,20 @@ export function Navbar() {
           ))}
         </nav>
 
-        <Link
-          href="/register"
-          className="inline-flex h-9 items-center rounded-lg bg-forge-orange px-4 text-sm font-semibold text-forge-black transition-colors hover:bg-forge-amber"
-        >
-          Register
-        </Link>
+        <div className="flex items-center gap-2">
+          <Link
+            href="/dashboard"
+            className="hidden h-9 items-center rounded-lg px-3 text-sm text-forge-mist transition-colors hover:text-forge-cream sm:inline-flex"
+          >
+            Sign in
+          </Link>
+          <Link
+            href="/register"
+            className="inline-flex h-9 items-center rounded-lg bg-forge-orange px-4 text-sm font-semibold text-forge-black transition-colors hover:bg-forge-amber"
+          >
+            Register
+          </Link>
+        </div>
       </div>
     </header>
   );
