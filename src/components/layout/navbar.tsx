@@ -4,6 +4,7 @@ import { BRAND } from "@/lib/brand";
 const links = [
   { href: "/programs", label: "Programs" },
   { href: "/courses", label: "Courses" },
+  { href: "/pricing", label: "Pricing" },
 ];
 
 export function Navbar() {

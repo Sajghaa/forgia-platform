@@ -237,3 +237,105 @@ export const COURSES: Course[] = [
     icon: "git",
   },
 ];
+
+export type PaymentOption = {
+  option: string;
+  amount: string;
+  when: string;
+};
+
+export const PAYMENT_PLANS: Record<
+  "hs" | "uni8" | "uni12",
+  { title: string; total: string; options: PaymentOption[] }
+> = {
+  hs: {
+    title: "High-School Program",
+    total: "40,000 RWF",
+    options: [
+      { option: "Full payment", amount: "40,000 RWF", when: "Before Day 1" },
+      {
+        option: "Two instalments",
+        amount: "20,000 RWF × 2",
+        when: "Registration + mid-program",
+      },
+    ],
+  },
+  uni8: {
+    title: "University — The Forge (8 weeks)",
+    total: "200,000 RWF",
+    options: [
+      {
+        option: "Full payment",
+        amount: "190,000 RWF (5% discount)",
+        when: "Before Day 1",
+      },
+      {
+        option: "Two instalments",
+        amount: "100,000 RWF × 2",
+        when: "Registration + Week 4",
+      },
+      {
+        option: "Four instalments",
+        amount: "50,000 RWF × 4",
+        when: "Every two weeks",
+      },
+    ],
+  },
+  uni12: {
+    title: "University — The Forge Extended (12 weeks)",
+    total: "280,000 RWF",
+    options: [
+      {
+        option: "Full payment",
+        amount: "266,000 RWF (5% discount)",
+        when: "Before Day 1",
+      },
+      {
+        option: "Three instalments",
+        amount: "~93,333 RWF × 3",
+        when: "Registration, Week 4, Week 8",
+      },
+      {
+        option: "Six instalments",
+        amount: "~46,667 RWF × 6",
+        when: "Every two weeks",
+      },
+    ],
+  },
+};
+
+export type Discount = {
+  offer: string;
+  value: string;
+  who: string;
+  highlight?: boolean;
+};
+
+export const DISCOUNTS: Discount[] = [
+  {
+    offer: "Early-bird",
+    value: "10% off",
+    who: "Register 2 weeks before start",
+  },
+  {
+    offer: "Team of 3+",
+    value: "15% off per person",
+    who: "Friends who register together",
+  },
+  {
+    offer: "Prior project",
+    value: "10% off",
+    who: "Submit a GitHub repo or deployed project — quality filter",
+  },
+  {
+    offer: "Founding Cohort",
+    value: "180,000 RWF",
+    who: "First 20 seats only — lifetime founding-member status",
+    highlight: true,
+  },
+  {
+    offer: "Forgiara Scholarship",
+    value: "1–2 full seats per cohort",
+    who: "Financial need + strong motivation — chosen by founders",
+  },
+];

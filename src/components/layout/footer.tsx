@@ -21,6 +21,7 @@ export function Footer() {
             <Link href="/programs" className="hover:text-forge-cream">Programs</Link>
             <Link href="/courses" className="hover:text-forge-cream">Courses</Link>
             <Link href="/register" className="hover:text-forge-cream">Register</Link>
+            <Link href="/pricing" className="hover:text-forge-cream">Pricing</Link>
           </nav>
           <p className="text-xs font-medium tracking-[0.2em] text-forge-orange">
             {BRAND.chant.join(" ")}
