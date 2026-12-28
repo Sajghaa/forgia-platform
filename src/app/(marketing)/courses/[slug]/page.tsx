@@ -6,6 +6,22 @@ import { Card } from "@/components/ui/card";
 import { COURSES, PROGRAMS } from "@/lib/constants";
 import { CourseIcon } from "@/components/marketing/course-icon";
 
+
+import type { Metadata } from "next";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const course = COURSES.find((c) => c.slug === slug);
+  if (!course) return { title: "Course not found" };
+  return {
+    title: course.name,
+    description: course.description,
+  };
+}
 export function generateStaticParams() {
   return COURSES.map((course) => ({ slug: course.slug }));
 }

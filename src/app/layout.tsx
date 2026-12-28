@@ -14,7 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Forgia — We don't teach code. We forge engineers.",
+  title: {
+    default: "Forgia — We don't teach code. We forge engineers.",
+    template: "%s — Forgia",
+  },
   description:
     "Practical Software Development Training & Mentorship. High-school and university programs.",
 };

@@ -8,6 +8,14 @@ import {
   UNIVERSITY_TIERS,
 } from "@/lib/constants";
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Pricing & Plans",
+  description:
+    "Payment plans, discounts, and founding cohort pricing for Forgia programs.",
+};
+
 const primaryLink =
   "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber";
 

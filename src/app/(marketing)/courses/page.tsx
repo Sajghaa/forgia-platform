@@ -1,6 +1,15 @@
 import { COURSES } from "@/lib/constants";
 import { Badge } from "@/components/ui/badge";
 import { CourseCard } from "@/components/marketing/course-card";
+import type { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title: "Programs",
+  description:
+    "Two programs. One forge. High-school and university software development training.",
+};
+
 
 export default function CoursesPage() {
   return (

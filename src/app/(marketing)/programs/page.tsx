@@ -3,6 +3,14 @@ import { Check } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { PROGRAMS, UNIVERSITY_TIERS } from "@/lib/constants";
+import type { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title: "Programs",
+  description:
+    "Two programs. One forge. High-school and university software development training.",
+};
 
 const primaryLink =
   "inline-flex h-11 items-center rounded-lg bg-forge-orange px-5 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber";
