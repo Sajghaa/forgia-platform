@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BRAND } from "@/lib/brand";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { MobileMenu } from "@/components/layout/mobile-menu";
 
 const links = [
   { href: "/programs", label: "Programs" },
@@ -35,16 +36,17 @@ export function Navbar() {
           <ThemeToggle />
           <Link
             href="/dashboard"
-            className="hidden h-9 items-center rounded-lg px-3 text-sm text-forge-mist transition-colors hover:text-forge-cream sm:inline-flex"
+            className="hidden h-9 items-center rounded-lg px-3 text-sm text-forge-mist transition-colors hover:text-forge-cream md:inline-flex"
           >
             Sign in
           </Link>
           <Link
             href="/register"
-            className="inline-flex h-9 items-center rounded-lg bg-forge-orange px-4 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber"
+            className="hidden h-9 items-center rounded-lg bg-forge-orange px-4 text-sm font-semibold text-forge-on-accent transition-colors hover:bg-forge-amber md:inline-flex"
           >
             Register
           </Link>
+          <MobileMenu />
         </div>
       </div>
     </header>
